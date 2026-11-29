@@ -1,6 +1,6 @@
 :root {
-    --body-font: "Source Serif 4", sans-serif;
-    --code-font: "Iosevka", "Cascadia Code", "SFMono-Regular", monospace;
+    --body-font: "Atkinson Hyperlegible", "IBM Plex Sans KR", sans-serif;
+    --code-font: "IBM Plex Mono", "SFMono-Regular", monospace;
 }
 
 body {
@@ -36,4 +36,29 @@ body .content .figure {
 
 #postamble {
     text-align: center;
+}
+
+.hello {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 2rem;
+}
+
+.hello .profile-photo {
+    width: 140px;
+    height: 140px;
+    object-fit: cover;
+    border-radius: 8px; /* use 50% for a circle */
+    flex-shrink: 0;
+}
+
+@media (max-width: 600px) {
+    .hello .outline-text-2 {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    .hello .profile-photo {
+        order: 0;
+    }
 }

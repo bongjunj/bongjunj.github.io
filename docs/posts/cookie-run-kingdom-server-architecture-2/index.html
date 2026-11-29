@@ -3,7 +3,6 @@
 "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en">
 <head>
-<!-- 2026-11-01 Sun 21:31 -->
 <meta http-equiv="Content-Type" content="text/html;charset=utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>쿠키런 킹덤 서버 아키텍처 2</title>
@@ -193,7 +192,7 @@
     { background-color: #ffff00; color: #000000; font-weight: bold; }
   .org-svg { }
 </style>
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><meta name="viewport" content="width=device-width, initial-scale=1.0"><link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,200..900;1,8..60,200..900&display=swap" rel="stylesheet"><link rel="stylesheet" href="/css/style.css" type="text/css"/>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><meta name="viewport" content="width=device-width, initial-scale=1.0"><link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400;1,700&family=IBM+Plex+Mono:ital,wght@0,400;0,500;0,600;0,700;1,400;1,700&family=IBM+Plex+Sans+KR:wght@400;500;600;700&display=swap" rel="stylesheet"><link rel="stylesheet" href="/css/style.css" type="text/css"/>
 </head>
 <body>
 <div id="preamble" class="status">
@@ -211,9 +210,9 @@
 계좌는 잔액를 관리해야하며 계좌 간의 송금 기능을 구현해야 한다. 이를
 CRUD와 Event Sourcing으로 각각 구현해보자.
 </p>
-<div id="outline-container-org56c59ff" class="outline-2">
-<h2 id="org56c59ff">CRUD</h2>
-<div class="outline-text-2" id="text-org56c59ff">
+<div id="outline-container-org0000001" class="outline-2">
+<h2 id="org0000001">CRUD</h2>
+<div class="outline-text-2" id="text-org0000001">
 <p>
 CRUD는 Create, Read, Update and Delete의 약어로 데이터를 생성하고 읽고
 수정하고 삭제하는 기능을 말한다. F#으로 CRUD를 나타내보면 다음과 같은
@@ -256,9 +255,9 @@ Mutex, Semaphor와 같은 Locking Mechanism이 도입을 하게 되는데 이러
 </p>
 </div>
 </div>
-<div id="outline-container-orgd859e6a" class="outline-2">
-<h2 id="orgd859e6a">Event Sourcing</h2>
-<div class="outline-text-2" id="text-orgd859e6a">
+<div id="outline-container-org0000006" class="outline-2">
+<h2 id="org0000006">Event Sourcing</h2>
+<div class="outline-text-2" id="text-org0000006">
 <p>
 Event Sourcing은 CRUD와 다른 방식으로 데이터를 다룬다. CRUD 이외에
 데이터를 다루는 방법이 있다는 것부터 생소한 개념이다. CRUD의 직관적인
@@ -266,7 +265,7 @@ Event Sourcing은 CRUD와 다른 방식으로 데이터를 다룬다. CRUD 이�
 </p>
 
 
-<div id="org355f56b" class="figure">
+<div id="org0000004" class="figure">
 <p><img src="event_sourcing_transition.png" alt="event_sourcing_transition.png" width="50%" />
 </p>
 <p><span class="figure-number">Figure 1: </span>"event<sub>sourcing</sub><sub>transition.png</sub>"</p>
@@ -314,7 +313,7 @@ replay라고 한다) 하지만 모든 read 요청에 replay를 하려면 성능�
 </p>
 
 
-<div id="orgc5f07d8" class="figure">
+<div id="org0000005" class="figure">
 <p><img src="event_sourcing_command_execution.png" alt="event_sourcing_command_execution.png" width="50%" />
 </p>
 </div>
@@ -349,9 +348,9 @@ let execute command state =
 </div>
 </div>
 </div>
-<div id="outline-container-org2efd805" class="outline-2">
-<h2 id="org2efd805">Why Event Sourcing?</h2>
-<div class="outline-text-2" id="text-org2efd805">
+<div id="outline-container-org0000009" class="outline-2">
+<h2 id="org0000009">Why Event Sourcing?</h2>
+<div class="outline-text-2" id="text-org0000009">
 <p>
 CRUD와 같은 기능을 구현하기 위해서 동원되는 개념만 해도 event sourcing이
 복잡한 기술이라는 것을 알 수 있다. 복잡한 만큼 강력하지만 그만큼
@@ -386,9 +385,9 @@ actor의 state를 관리하는 방법을 제공한다.
 </p>
 </div>
 </div>
-<div id="outline-container-org2cb9e65" class="outline-2">
-<h2 id="org2cb9e65">But still&hellip;</h2>
-<div class="outline-text-2" id="text-org2cb9e65">
+<div id="outline-container-org000000c" class="outline-2">
+<h2 id="org000000c">But still&hellip;</h2>
+<div class="outline-text-2" id="text-org000000c">
 <p>
 하지만 Event Sourcing이 복잡한 기술인 것은 틀림없다. 직관적인 모델이
 아니라 이해하는 데 많은 노력이 필요하고, 운영 상에 어려움도 많아진다.
@@ -405,7 +404,6 @@ actor의 state를 관리하는 방법을 제공한다.
 </div>
 <div id="postamble" class="status">
 <p class="date">Date: 2021-08-30 Mon 00:00</p>
-<p class="date">Created: 2026-11-01 Sun 21:31</p>
 </div>
 </body>
 </html>

@@ -1,4 +1,4 @@
-.PHONY: all org-build build
+.PHONY: all build clean serve
 
 all: org-build
 

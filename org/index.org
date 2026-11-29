@@ -17,6 +17,8 @@
 #+LATEX_HEADER: \titlespacing*{\section}{0pt}{2ex}{1.2ex}
 
 #+begin_export html
+<div class="hello">
+<img class="profile-photo" src="images/profile.jpg" alt="Bongjun Jang" />
 <p>
 I'm a Master's student at KAIST School of Computing.
 I'm interested in applying formal methods (PL, Logics) and AI to
@@ -32,7 +34,13 @@ with formal guarantees.
 I sometimes write
 <a href="posts/index.html">blog</a>
 posts on what I have read, my thoughts and experiences.
+</br>
+Do you love beautiful fonts? This blog uses
+<a href="https://fonts.google.com/specimen/Atkinson+Hyperlegible">Atkinson Hyperlegible</a> for English prose,
+<a href="https://fonts.google.com/specimen/IBM+Plex+Sans+KR">IBM Plex Sans KR</a> for Korean prose, and
+<a href="https://fonts.google.com/specimen/IBM+Plex+Mono">IBM Plex Mono</a> for code snippets.
 </p>
+</div>
 #+end_export
 
 * Contact
