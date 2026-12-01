@@ -1,0 +1,135 @@
+:root {
+    --body-font: "Atkinson Hyperlegible", "IBM Plex Sans KR", sans-serif;
+    --code-font: "IBM Plex Mono", "SFMono-Regular", monospace;
+}
+
+body {
+    font-family: var(--body-font);
+}
+
+code, pre {
+    font-family: var(--code-font);
+}
+
+header {
+    font-family: var(--body-font);
+}
+
+#content {
+    max-width: 60em;
+    margin: auto;
+    padding: 0 1rem 3rem;
+}
+
+.title {
+    text-align: center;
+    margin-bottom: 0.6em;
+}
+
+.site-header {
+    text-align: center;
+    margin: 1rem auto 3rem;
+    font-size: 1.2rem;
+    font-weight: bold;
+}
+
+.site-header a {
+    color: inherit;
+    text-decoration: none;
+}
+
+pre {
+    border: 1px solid #e6e6e6;
+    border-radius: 3px;
+    background-color: #f2f2f2;
+    padding: 8pt;
+    overflow: auto;
+    margin: 1.2em;
+}
+
+.highlight pre {
+    padding: 8pt;
+    border: 1px solid #e6e6e6;
+    border-radius: 3px;
+    overflow: auto;
+    margin: 1.2em;
+}
+
+figure,
+body .content .figure {
+    padding: 1em;
+    margin: 1em auto;
+    text-align: center;
+}
+
+figure img,
+body .content .figure img {
+    max-width: 65%;
+    height: auto;
+}
+
+article p > img:only-child {
+    display: block;
+    margin: 1em auto;
+    max-width: 65%;
+    height: auto;
+}
+
+article img {
+    max-width: 100%;
+    height: auto;
+}
+
+figure figcaption,
+body .content .figure p {
+    text-align: center;
+}
+
+blockquote {
+    border-left: 3px solid #d0d7de;
+    margin: 1.2em 0;
+    padding: 0.2em 1em;
+    color: #555;
+}
+
+table {
+    border-collapse: collapse;
+}
+
+td, th {
+    vertical-align: top;
+}
+
+dt {
+    font-weight: bold;
+}
+
+.hello {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 2rem;
+}
+
+.hello .profile-photo {
+    width: 140px;
+    height: 140px;
+    object-fit: cover;
+    border-radius: 8px;
+    flex-shrink: 0;
+}
+
+@media (max-width: 600px) {
+    .hello {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    .hello .profile-photo {
+        order: 0;
+    }
+    figure img,
+    body .content .figure img,
+    article p > img:only-child {
+        max-width: 100%;
+    }
+}

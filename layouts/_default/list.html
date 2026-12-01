@@ -1,0 +1,9 @@
+{{ define "main" }}
+<h1 class="title">{{ .Title }}</h1>
+{{ .Content }}
+<ul class="post-list">
+  {{- range .Pages.ByDate.Reverse }}
+  <li><a href="{{ .RelPermalink }}">{{ .Title }}</a></li>
+  {{- end }}
+</ul>
+{{ end }}

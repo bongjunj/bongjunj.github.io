@@ -1,14 +1,12 @@
 .PHONY: all build clean serve
 
-all: org-build
+all: build
 
-org-build:
-	emacs -Q -script ./publish.el
+build:
+	hugo --cleanDestinationDir
 
 clean:
-	rm -rf public
-	mkdir -p public
+	rm -rf docs
 
 serve:
-	npx browser-sync start --server "docs" --files "docs/**/*"
-
+	hugo server -D

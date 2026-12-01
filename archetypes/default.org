@@ -1,0 +1,3 @@
+#+TITLE: {{ replace .File.ContentBaseName "-" " " | title }}
+#+DATE: {{ now.Format "<2006-01-02 Mon>" }}
+

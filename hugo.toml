@@ -1,0 +1,10 @@
+baseURL = 'https://bongjunj.github.io/'
+locale = 'en'
+title = 'Bongjun Jang'
+publishDir = 'docs'
+disableKinds = ['taxonomy', 'term']
+
+[markup]
+  [markup.highlight]
+    style = 'github'
+    noClasses = true
