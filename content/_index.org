@@ -54,7 +54,7 @@ Do you love beautiful fonts? This blog uses
   - Minor in Cybersecurity, New York University (Fall 2023)
 
 * Publications
-- Automated Transplantation of Peephole Optimizations (ICSE 2027)
+- Automated Transplantation of Peephole Optimizations (ICSE 2027, To Appear)
   - *Bongjun Jang*, Hyunbin Kim, Kihong Heo
 - Optimization-Directed Compiler Fuzzing for Continuous Translation Validation ([[https://pldi25.sigplan.org/][PLDI 2025]])
   - Jaeseong Kwon, *Bongjun Jang*, Juneyoung Lee, and Kihong Heo
