@@ -104,6 +104,24 @@ dt {
     font-weight: bold;
 }
 
+li {
+    margin: 0.2em 0;
+}
+
+li > p {
+    margin: 0;
+}
+
+li > p + p {
+    margin-top: 0.5em;
+}
+
+li > ul,
+li > ol {
+    margin-top: 0.2em;
+    margin-bottom: 0.4em;
+}
+
 .hello {
     display: flex;
     align-items: center;
